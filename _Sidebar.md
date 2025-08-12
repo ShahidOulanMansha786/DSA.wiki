@@ -2,6 +2,6 @@
 
 - [Home](Home)
 - **Recursion**
-  - [subset]
+  - [subset](subsets)
   - [Python Notes](Programming/Python%20Notes)
   - [C++ Notes](Programming/C++%20Notes)
